@@ -2,27 +2,61 @@
 
 
 
-\### Applied AI Engineer | Python Developer | AI Systems \& Backend Engineering
+\### Aspiring Applied AI Engineer | Python Developer | AI \& Backend Systems
 
 
 
-I build practical AI-powered applications and backend systems, with a focus on \*\*AI reliability, intelligent automation, software security, and enterprise workflows\*\*.
+I'm an aspiring software and AI engineer interested in building practical AI applications, intelligent automation systems, and reliable backend solutions.
 
 
 
-I enjoy taking ideas from architecture to implementation — designing APIs, building AI pipelines, implementing guardrails, testing systems, and documenting engineering decisions.
+I enjoy solving engineering problems, experimenting with AI technologies, and turning ideas into working projects.
 
 
 
-\- 🔭 Currently building AI-powered developer tools and autonomous support systems.
+\- 🔭 Currently building projects in Applied AI, LLM Engineering, and Intelligent Automation.
 
-\- 🤖 Interested in Applied AI, LLM applications, AI agents, and evaluation engineering.
+\- 🌱 Learning more about AI agents, RAG, system design, and software engineering.
 
-\- 🛠️ Working with Python, FastAPI, React, Java, and machine learning frameworks.
+\- 🧠 Interested in AI reliability, developer tools, and enterprise applications.
 
-\- 🧪 Interested in AI safety, prompt-injection resistance, testing, and reliable automation.
+\- 🎯 Goal: Build impactful AI products and grow as an Applied AI Engineer.
 
-\- 📌 Focused on building practical, demonstrable engineering projects.
+
+
+\---
+
+
+
+\## 🛠️ Technical Skills
+
+
+
+\*\*Programming Languages:\*\* Python, C++, Java, JavaScript
+
+
+
+\*\*AI \& Machine Learning:\*\* TensorFlow, Keras, NumPy, Pandas, OpenCV, Machine Learning, Deep Learning
+
+
+
+\*\*AI Engineering:\*\* LLM Applications, Prompt Engineering, AI Evaluation, RAG Concepts, AI Guardrails
+
+
+
+\*\*Backend Development:\*\* FastAPI, Spring Boot, REST APIs
+
+
+
+\*\*Frontend Development:\*\* React, HTML, CSS, TypeScript
+
+
+
+\*\*Databases:\*\* MySQL, SQLite
+
+
+
+\*\*Tools \& Platforms:\*\* Git, GitHub, GitHub Actions, Docker, VS Code
 
 
 
@@ -34,7 +68,7 @@ I enjoy taking ideas from architecture to implementation — designing APIs, bui
 
 
 
-\### 1. Autonomous Support Escalation Agent
+\### 🤖 Autonomous Support Escalation Agent
 
 
 
@@ -42,103 +76,83 @@ A multi-tenant AI-assisted customer support platform designed to classify suppor
 
 
 
-\*\*Key engineering areas:\*\*
-
-\- AI-assisted ticket classification and confidence-aware routing.
+\- AI-assisted ticket classification and confidence-based routing.
 
 \- Knowledge-base retrieval and grounded responses.
 
-\- FastAPI backend and REST API architecture.
+\- Authentication and role-based access control.
 
-\- JWT authentication and role-based access control.
+\- Multi-tenant data isolation and audit logging.
 
-\- Multi-tenant data isolation.
-
-\- Tool execution controls and audit logging.
-
-\- Automated testing and CI/CD.
+\- Controlled tool execution and automated testing.
 
 
 
-\*\*Tech:\*\* Python · FastAPI · Pydantic · SQLite · JWT · Docker
+\*\*Tech:\*\* Python, FastAPI, Pydantic, SQLite, JWT, Docker
 
 
 
-\[View Repository](https://github.com/ujwalkumar897-bit/autonomous-support-escalation-agent)
+🔗 \[View Project](https://github.com/ujwalkumar897-bit/autonomous-support-escalation-agent)
 
 
 
-\### 2. AI-First PR Diff Guardrail
+\### 🔍 AI-First PR Diff Guardrail
 
 
 
-An AI-assisted code review and security analysis platform that examines pull-request diffs, identifies risky code changes, validates findings, and supports policy-based review decisions.
+A developer-focused code review and security analysis platform that analyses pull-request diffs to identify risky changes and support evidence-based review decisions.
 
 
 
-\*\*Key engineering areas:\*\*
+\- Deterministic security analysis using CWE/OWASP-mapped rules.
 
-\- Deterministic security analysis with CWE/OWASP-mapped rules.
-
-\- AI-assisted code review using structured outputs.
+\- AI-assisted code review and structured outputs.
 
 \- Evidence and file/line validation.
-
-\- Prompt-injection-aware review pipeline.
 
 \- Risk scoring and policy enforcement.
 
 \- Regression evaluation and automated testing.
 
-\- React and TypeScript dashboard with FastAPI backend.
+
+
+\*\*Tech:\*\* Python, FastAPI, React, TypeScript, SQLite, LLM APIs
 
 
 
-\*\*Tech:\*\* Python · FastAPI · React · TypeScript · SQLite · LLM APIs · Pytest
+🔗 \[View Project](https://github.com/ujwalkumar897-bit/ai-pr-diff-guardrail)
 
 
 
-\[View Repository](https://github.com/ujwalkumar897-bit/ai-pr-diff-guardrail)
+\### 🧬 Breast Cancer Detection Using BreakHis
 
 
 
-\### 3. Breast Cancer Detection Using BreakHis
+A deep-learning research project exploring breast histopathology image classification, including benign-versus-malignant detection and subtype classification.
 
 
 
-A deep-learning research project exploring benign and malignant breast histopathology image classification and subtype classification.
+\*\*Tech:\*\* Python, TensorFlow/Keras, CNN, MobileNetV2, OpenCV
 
 
 
-\*\*Key areas:\*\* Image preprocessing, augmentation, CNNs, MobileNetV2, model evaluation.
+🔗 \[View Project](https://github.com/ujwalkumar897-bit/breast-cancer-detection-breakhis)
 
 
 
-\*\*Tech:\*\* Python · TensorFlow/Keras · OpenCV · NumPy · Pandas
+\### 📡 SisFall — Human Fall Detection
 
 
 
-\[View Repository](https://github.com/ujwalkumar897-bit/breast-cancer-detection-breakhis)
+A sensor-based fall-detection project using accelerometer and gyroscope time-series data.
 
 
 
-\### 4. SisFall Fall Detection
+\*\*Tech:\*\* Python, NumPy, Pandas, Machine Learning
 
 
 
-A sensor-based activity recognition and fall-detection project using accelerometer and gyroscope time-series data.
-
-
-
-\*\*Key areas:\*\* Signal preprocessing, normalization, sliding-window generation, and classification.
-
-
-
-\*\*Tech:\*\* Python · NumPy · Pandas · Machine Learning
-
-
-
-\[View Repository](https://github.com/ujwalkumar897-bit/sisfall-fall-detection)
+🔗 \[View Project](https://github.com/ujwalkumar897-bit/sisfall-fall-detection)
 
 
 
@@ -146,81 +160,13 @@ A sensor-based activity recognition and fall-detection project using acceleromet
 
 
 
-\## 💻 Tech Stack
+\## 📚 Currently Exploring
 
 
 
-\*\*Languages\*\*
+\- Applied AI and LLM Engineering
 
-
-
-!\[Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-
-!\[C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)
-
-!\[Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
-
-!\[JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-
-!\[Verilog](https://img.shields.io/badge/Verilog-555555?style=for-the-badge)
-
-
-
-\*\*AI / Machine Learning\*\*
-
-
-
-!\[TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)
-
-!\[OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge\&logo=opencv\&logoColor=white)
-
-!\[Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)
-
-!\[NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)
-
-
-
-\*\*Backend / Frontend / Database\*\*
-
-
-
-!\[FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)
-
-!\[React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-
-!\[Spring Boot](https://img.shields.io/badge/Spring\_Boot-6DB33F?style=for-the-badge\&logo=springboot\&logoColor=white)
-
-!\[MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
-
-!\[SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)
-
-
-
-\*\*Tools \& Engineering\*\*
-
-
-
-!\[Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-
-!\[GitHub Actions](https://img.shields.io/badge/GitHub\_Actions-2088FF?style=for-the-badge\&logo=githubactions\&logoColor=white)
-
-!\[Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
-
-!\[Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)
-
-
-
-\---
-
-
-
-\## 🎯 Areas of Interest
-
-
-
-\- Applied AI \& LLM Engineering
-
-\- AI Agents and Workflow Automation
+\- AI Agents and Autonomous Workflows
 
 \- Retrieval-Augmented Generation (RAG)
 
@@ -228,9 +174,7 @@ A sensor-based activity recognition and fall-detection project using acceleromet
 
 \- Software Security and Code Analysis
 
-\- Backend and Distributed Systems
-
-\- Machine Learning and Deep Learning
+\- Backend Architecture and System Design
 
 
 
@@ -254,17 +198,21 @@ A sensor-based activity recognition and fall-detection project using acceleromet
 
 
 
-\## 🤝 Let's Connect
+\## 🤝 Connect With Me
 
 
 
-I'm interested in connecting with engineers, researchers, and teams working on Applied AI, AI products, and reliable software systems.
+\- \*\*GitHub:\*\* \[@ujwalkumar897-bit](https://github.com/ujwalkumar897-bit)
 
 
 
-\- GitHub: \[@ujwalkumar897-bit](https://github.com/ujwalkumar897-bit)
+I'm open to learning opportunities, internships, collaborations, and conversations around Applied AI, software engineering, and building useful technology.
 
 
 
-\*\*Building systems. Solving problems. Learning continuously.\*\*
+\---
+
+
+
+⭐ Thanks for visiting my profile!
 
