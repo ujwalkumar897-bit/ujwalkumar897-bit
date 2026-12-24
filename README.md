@@ -1,218 +1,126 @@
-\# Hi, I'm Ujwal 👋
+﻿# Hey, I'm Ujwal Kumar 👋
 
+### Applied AI Engineer | Python Developer | Software Engineering
 
+I build AI-powered applications and backend systems focused on intelligent automation, developer productivity, and reliable software.
 
-\### Aspiring Applied AI Engineer | Python Developer | AI \& Backend Systems
+I enjoy working across the engineering lifecycle — from designing system architecture and developing APIs to implementing AI workflows, security controls, and automated testing.
 
+- 🔭 Building applied AI products and intelligent automation systems.
+- 🧠 Exploring LLM engineering, AI agents, evaluation, and software security.
+- ⚙️ Interested in backend engineering, scalable applications, and developer tools.
+- 🎯 Focused on building practical products that solve real engineering problems.
 
+---
 
-I'm an aspiring software and AI engineer interested in building practical AI applications, intelligent automation systems, and reliable backend solutions.
+## 🧰 Tech Stack
 
+**Languages**
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-I enjoy solving engineering problems, experimenting with AI technologies, and turning ideas into working projects.
+**AI & Machine Learning**
 
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 
+**Backend & Frontend**
 
-\- 🔭 Currently building projects in Applied AI, LLM Engineering, and Intelligent Automation.
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 
-\- 🌱 Learning more about AI agents, RAG, system design, and software engineering.
+**Databases & Tools**
 
-\- 🧠 Interested in AI reliability, developer tools, and enterprise applications.
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-\- 🎯 Goal: Build impactful AI products and grow as an Applied AI Engineer.
+---
 
+## 🚀 Featured Projects
 
+### 01. AI-First PR Diff Guardrail
 
-\---
+**AI-assisted code review, security analysis, and policy enforcement.**
 
+A developer-focused platform that analyses pull-request diffs, detects security risks, validates findings against source evidence, and supports policy-based review decisions.
 
+- Deterministic security analysis with CWE/OWASP-mapped rules.
+- AI-assisted code review with structured output validation.
+- File, line, and evidence grounding.
+- Risk scoring and configurable policy decisions.
+- Regression evaluation and CI integration.
 
-\## 🛠️ Technical Skills
+**Built with:** Python · FastAPI · React · TypeScript · SQLite
 
+[![Repository](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github)](https://github.com/ujwalkumar897-bit/ai-pr-diff-guardrail)
 
+### 02. Autonomous Support Escalation Agent
 
-\*\*Programming Languages:\*\* Python, C++, Java, JavaScript
+**Multi-tenant AI-assisted customer support automation.**
 
+A support platform designed to classify tickets, prioritise customer issues, retrieve relevant knowledge, and route cases through controlled workflows.
 
+- Confidence-aware ticket triage and prioritisation.
+- Knowledge-base retrieval and grounded responses.
+- Multi-tenant organisation and user management.
+- JWT authentication and role-based access control.
+- Allow-listed tool execution and audit logging.
 
-\*\*AI \& Machine Learning:\*\* TensorFlow, Keras, NumPy, Pandas, OpenCV, Machine Learning, Deep Learning
+**Built with:** Python · FastAPI · Pydantic · SQLite · JWT · Docker
 
+[![Repository](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github)](https://github.com/ujwalkumar897-bit/autonomous-support-escalation-agent)
 
+---
 
-\*\*AI Engineering:\*\* LLM Applications, Prompt Engineering, AI Evaluation, RAG Concepts, AI Guardrails
+## 🧪 Other Projects
 
+| Project | Focus | Technologies |
+|---|---|---|
+| [Breast Cancer Detection](https://github.com/ujwalkumar897-bit/breast-cancer-detection-breakhis) | Histopathology image classification | Python, TensorFlow, CNN |
+| [SisFall Fall Detection](https://github.com/ujwalkumar897-bit/sisfall-fall-detection) | Sensor-based fall detection | Python, NumPy, Pandas |
+| [Multi-Tenant Enterprise Platform](https://github.com/ujwalkumar897-bit/multi-tenant-enterprise-platform) | Enterprise service management | Java, Spring Boot, React, MySQL |
+| [Employee Leave Management System](https://github.com/ujwalkumar897-bit/employee-leave-management-system) | Enterprise application development | Java, Spring Boot, React |
 
+---
 
-\*\*Backend Development:\*\* FastAPI, Spring Boot, REST APIs
+## 🧠 Areas of Interest
 
+- Applied AI & LLM Engineering
+- AI Agents and Workflow Automation
+- Retrieval-Augmented Generation (RAG)
+- AI Evaluation and Reliability
+- Software Security and Code Analysis
+- Backend Architecture and System Design
 
+---
 
-\*\*Frontend Development:\*\* React, HTML, CSS, TypeScript
+## 📈 GitHub Activity
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ujwalkumar897-bit&show_icons=true&hide_border=true&theme=tokyonight)
 
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ujwalkumar897-bit&layout=compact&hide_border=true&theme=tokyonight)
 
-\*\*Databases:\*\* MySQL, SQLite
+---
 
+## 🤝 Let's Connect
 
+I'm interested in collaborating on applied AI, developer tools, and software engineering projects.
 
-\*\*Tools \& Platforms:\*\* Git, GitHub, GitHub Actions, Docker, VS Code
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ujwalkumar897-bit)
 
+---
 
-
-\---
-
-
-
-\## 🚀 Featured Projects
-
-
-
-\### 🤖 Autonomous Support Escalation Agent
-
-
-
-A multi-tenant AI-assisted customer support platform designed to classify support tickets, prioritise issues, retrieve relevant knowledge, and route cases through controlled workflows.
-
-
-
-\- AI-assisted ticket classification and confidence-based routing.
-
-\- Knowledge-base retrieval and grounded responses.
-
-\- Authentication and role-based access control.
-
-\- Multi-tenant data isolation and audit logging.
-
-\- Controlled tool execution and automated testing.
-
-
-
-\*\*Tech:\*\* Python, FastAPI, Pydantic, SQLite, JWT, Docker
-
-
-
-🔗 \[View Project](https://github.com/ujwalkumar897-bit/autonomous-support-escalation-agent)
-
-
-
-\### 🔍 AI-First PR Diff Guardrail
-
-
-
-A developer-focused code review and security analysis platform that analyses pull-request diffs to identify risky changes and support evidence-based review decisions.
-
-
-
-\- Deterministic security analysis using CWE/OWASP-mapped rules.
-
-\- AI-assisted code review and structured outputs.
-
-\- Evidence and file/line validation.
-
-\- Risk scoring and policy enforcement.
-
-\- Regression evaluation and automated testing.
-
-
-
-\*\*Tech:\*\* Python, FastAPI, React, TypeScript, SQLite, LLM APIs
-
-
-
-🔗 \[View Project](https://github.com/ujwalkumar897-bit/ai-pr-diff-guardrail)
-
-
-
-\### 🧬 Breast Cancer Detection Using BreakHis
-
-
-
-A deep-learning research project exploring breast histopathology image classification, including benign-versus-malignant detection and subtype classification.
-
-
-
-\*\*Tech:\*\* Python, TensorFlow/Keras, CNN, MobileNetV2, OpenCV
-
-
-
-🔗 \[View Project](https://github.com/ujwalkumar897-bit/breast-cancer-detection-breakhis)
-
-
-
-\### 📡 SisFall — Human Fall Detection
-
-
-
-A sensor-based fall-detection project using accelerometer and gyroscope time-series data.
-
-
-
-\*\*Tech:\*\* Python, NumPy, Pandas, Machine Learning
-
-
-
-🔗 \[View Project](https://github.com/ujwalkumar897-bit/sisfall-fall-detection)
-
-
-
-\---
-
-
-
-\## 📚 Currently Exploring
-
-
-
-\- Applied AI and LLM Engineering
-
-\- AI Agents and Autonomous Workflows
-
-\- Retrieval-Augmented Generation (RAG)
-
-\- AI Evaluation and Reliability
-
-\- Software Security and Code Analysis
-
-\- Backend Architecture and System Design
-
-
-
-\---
-
-
-
-\## 📊 GitHub Statistics
-
-
-
-!\[GitHub Stats](https://github-readme-stats.vercel.app/api?username=ujwalkumar897-bit\&show\_icons=true\&theme=tokyonight\&hide\_border=true)
-
-
-
-!\[Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ujwalkumar897-bit\&layout=compact\&theme=tokyonight\&hide\_border=true)
-
-
-
-\---
-
-
-
-\## 🤝 Connect With Me
-
-
-
-\- \*\*GitHub:\*\* \[@ujwalkumar897-bit](https://github.com/ujwalkumar897-bit)
-
-
-
-I'm open to learning opportunities, internships, collaborations, and conversations around Applied AI, software engineering, and building useful technology.
-
-
-
-\---
-
-
-
-⭐ Thanks for visiting my profile!
-
+<p align="center">
+  <i>Building useful things. Learning continuously. Engineering with purpose.</i>
+</p>
